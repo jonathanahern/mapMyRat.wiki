@@ -70,6 +70,7 @@
                 activity : "jog",
                 directions : "just go",
                 waypoints : "[23453245,3452345,243253245]",
+                likes : "[345,349]"
             },
             "29" : {
                 id : "29",
@@ -77,6 +78,7 @@
                 activity : "skip",
                 directions : "tie your shoes",
                 waypoints : "[75474567,34563456,43563563456]",
+                likes : "[3345,7349]"
             },
             "66" : {
                 id : "66",
@@ -84,7 +86,57 @@
                 activity : "slime",
                 directions : "ghost busters",
                 waypoints : "[2349845,9834534,4543345]",
+                likes : "[]"
             }
         }
+    },
+     likes : {
+        byId : {
+            "345" : {
+                id : "345",
+                route_id : "21",
+                user_id : "1",
+            },
+            "349" : {
+                id : "349",
+                route_id : "21",
+                user_id : "2",
+            },
+            "345" : {
+                id : "7349",
+                route_id : "29",
+                user_id : "2",
+            },
+            "345" : {
+                id : "3345",
+                route_id : "29",
+                user_id : "1",
+            },
+        }
+    },
+     likes : {
+        byId : {
+            "345" : {
+                id : "345",
+                route_id : "21",
+                user_id : "1",
+            },
+            "349" : {
+                id : "349",
+                route_id : "21",
+                user_id : "2",
+            },
+            "345" : {
+                id : "7349",
+                route_id : "29",
+                user_id : "2",
+            },
+            "345" : {
+                id : "3345",
+                route_id : "29",
+                user_id : "1",
+            },
+        }
     }
+
 }
