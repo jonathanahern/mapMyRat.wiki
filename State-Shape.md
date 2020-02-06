@@ -29,6 +29,7 @@
                 calories : "102"
                 description : "it hurts"
                 route_id : "21"
+                comments : "[]"
             },
             "2" : {
                 id : "2",
@@ -39,6 +40,7 @@
                 calories : "103"
                 description : "boring"
                 route_id : "29"
+                comments : "[8,12]"
             },
             "4" : {
                 id : "4",
@@ -49,6 +51,7 @@
                 calories : "2"
                 description : "i look good"
                 route_id : null
+                comments : "[7,71]"
             },
             "32" : {
                 id : "32",
@@ -59,6 +62,7 @@
                 calories : "66"
                 description : "running is ok"
                 route_id : "66"
+                comments : "[]"
             },
         },
     },
@@ -114,27 +118,35 @@
             },
         }
     },
-     likes : {
+     comments : {
         byId : {
-            "345" : {
-                id : "345",
-                route_id : "21",
-                user_id : "1",
+            "7" : {
+                id : "7",
+                user_id : "21",
+                response_id : "1",
+                workout_id : "2",
+                content : "Nice workout bro",
             },
-            "349" : {
-                id : "349",
-                route_id : "21",
-                user_id : "2",
+            "8" : {
+                id : "8",
+                user_id : "21",
+                response_id : "",
+                workout_id : "4",
+                content : "Where dis?",
             },
-            "345" : {
-                id : "7349",
-                route_id : "29",
-                user_id : "2",
+            "12" : {
+                id : "12",
+                user_id : "21",
+                response_id : "",
+                workout_id : "2",
+                content : "As if",
             },
-            "345" : {
-                id : "3345",
-                route_id : "29",
-                user_id : "1",
+            "71" : {
+                id : "71",
+                user_id : "21",
+                response_id : "1",
+                workout_id : "4",
+                content : "Not telling",
             },
         }
     }
