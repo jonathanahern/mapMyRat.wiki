@@ -1,4 +1,4 @@
-# MVPs (70 hrs est.)
+# MVPs (78 hrs est.)
 
 ## Auth/Login (14 hrs)
 * Backend auth (2 hrs)
@@ -15,10 +15,11 @@
 * Log different rodents (4 hrs)
 * Style map UI (6 hrs)
 
-## Dashboard that tracks completed runs (13 hrs)
+## Dashboard that tracks completed runs (21 hrs)
 * Add front end functionality (4 hrs)
 * Tie to backend (3 hrs)
 * Style the dashboard (6 hrs)
+* Create graph of rat rate (8 hrs)
 
 ## Friending other rodent enthusiasts (7 hrs)
 * Create search function (2 hrs)
