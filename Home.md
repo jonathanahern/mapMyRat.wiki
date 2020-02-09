@@ -1,1 +1,1 @@
-Welcome to the mapMyRun wiki!
+Welcome to the mapMyRat wiki!
