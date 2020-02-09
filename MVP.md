@@ -35,7 +35,7 @@
 * Style the comment fields (1 hr)
 
 ## Wrap Up
-Clean site (3 hrs)
-Ready for mobile (4 hrs)
-Push to Heroku (3 hrs)
+* Clean site (3 hrs)
+* Ready for mobile (4 hrs)
+* Push to Heroku (3 hrs)
 
