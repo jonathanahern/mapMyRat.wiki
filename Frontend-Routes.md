@@ -13,14 +13,18 @@ The following routes, defined in App, will render components between NavBar and 
 /
 *   Splash
 
+
 /login
 *   Login Form
+
 
 /signup
 *   Signup Form
 
+
 /ratRoute
 *   Route Form
+
 
 /myDashboard
 * Route Index
@@ -28,21 +32,25 @@ The following routes, defined in App, will render components between NavBar and 
     * Comment Index
       * Comment Index Item
 
+
 /activityFeed
 * Route Index (includes friends)
   * Route Index Item
     * Comment Index
       * Comment Index Item
 
+
 /myFriends
 * Friend Index
   * Friend Index Item
 
+
 /findFriends
 * Friend Search Form
 
+
 /searchRoutes
-* Route Search Form
+*   Route Search Form
 
 
 
