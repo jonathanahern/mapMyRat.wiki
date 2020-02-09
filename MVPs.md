@@ -1,4 +1,4 @@
-# MVPs (78 hrs est.)
+# MVPs (88 hrs est.)
 
 ## Auth/Login (14 hrs)
 * Backend auth (2 hrs)
@@ -34,4 +34,8 @@
 * Tie to backend with tables (2 hrs)
 * Style the comment fields (1 hr)
 
+## Wrap Up
+Clean site (3 hrs)
+Ready for mobile (4 hrs)
+Push to Heroku (3 hrs)
 
