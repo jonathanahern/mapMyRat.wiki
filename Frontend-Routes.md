@@ -6,7 +6,6 @@ Components:
      * (main)
      * Footer
 
-
 ***
 
 The following routes, defined in App, will render components between NavBar and Footer.
@@ -41,6 +40,9 @@ The following routes, defined in App, will render components between NavBar and 
 
 /findFriends
 * Friend Search Form
+
+/searchRoutes
+* Route Search Form
 
 
 
