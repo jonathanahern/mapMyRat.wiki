@@ -7,38 +7,37 @@
 
 **users**
 
-GET /api/users - returns the user information
+* GET /api/users - returns the user information
 
-POST /api/users - sign up
+* POST /api/users - sign up
 
 **session**
 
-POST /api/session - log in
+* POST /api/session - log in
 
-DELETE /api/session - log out
+* DELETE /api/session - log out
 
-**Workouts**
+**rat routes**
 
-GET /api/workouts - returns relevant workouts
+* GET /api/routes - returns relevant routes
 
-GET /api/workouts/:id - returns workout
+* GET /api/routes/:id - returns route
 
-POST /api/workouts - creates a workout
+* POST /api/routes - creates a workout
 
-PATCH /api/workouts/:id - edit a workout
+* PATCH /api/routes/:id - edit a workout
 
-DELETE /api/workouts/:id - remove a workout
+* DELETE /api/routes/:id - remove a workout
 
-**Routes**
+**friends**
 
-GET /api/routes - returns relevant routes
+* POST /api/friends - creates a friendship
 
-GET /api/routes/:id - returns route
+* DELETE /api/friends/:id - kills a friendship
 
-POST /api/routes - creates a workout
+**comments**
 
-PATCH /api/routes/:id - edit a workout
+* GET /api/comments - returns relevant comments
 
-DELETE /api/routes/:id - remove a workout
-
+* POST /api/comments - creates a comment
 
