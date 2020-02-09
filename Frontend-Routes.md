@@ -1,14 +1,14 @@
 Components:
 
-       Root
+* Root
 
-           App
+   * App
 
-              NavBar 
+     * NavBar 
 
-              (main)
+     * (main)
 
-              Footer
+     * Footer
 
 
 ***
@@ -16,21 +16,50 @@ Components:
 The following routes, defined in App, will render components between NavBar and Footer.
 
 /
-
-      Login Form
+*   Splash
 
 /login
 
-     SessionForm
+*   Login Form
 
 /signup
 
-     Route Map
+*   Signup Form
 
-/route
+/ratRoute
 
-     Work Out
- 
-/workout/new
+*   Route Form
 
-     Work Index
+/myDashboard
+
+* Route Index
+
+  * Route Index Item
+
+    * Comment Index
+
+      * Comment Index Item
+
+/activityFeed
+
+* Route Index (includes friends)
+
+  * Route Index Item
+
+    * Comment Index
+
+      * Comment Index Item
+
+/myFriends
+
+* Friend Index
+
+  * Friend Index Item
+
+/findFriends
+
+* Friend Search Form
+
+
+
+
