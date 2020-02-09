@@ -26,7 +26,6 @@
 | column name  	| data type 	| details              	|
 |--------------	|-----------	|----------------------	|
 | id           	| integer   	| not null, primary ke 	|
-| route_id     	| integer   	| not null, foreign     |
 | user_id      	| integer   	| not null, foreign     |
 | longitude    	| float     	| not null             	|
 | latitude     	| float     	| not null             	|
