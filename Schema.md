@@ -6,6 +6,7 @@
 | first_name      	| string    	| not null              	|
 | last_name       	| string    	| not null              	|
 | email           	| string    	| not null, indexed     	|
+| img_url           	| string    	| not null               	|
 | password_digest 	| string    	|                       	|
 | session_token   	| string    	| not null, indexed     	|
 | birthday        	| date      	| not null              	|
@@ -17,6 +18,7 @@
 * index on email, unique: true
 * index on session_token, unique:true
 * gender inclusion m/f
+* default img_url
 * country inclusion big ole country dropdown (constant)
 
 ## rat routes
