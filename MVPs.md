@@ -1,4 +1,4 @@
-# MVPs (est time 70 hrs)
+# MVPs (70 hrs est.)
 
 ## Auth/Login (14 hrs)
 * Backend auth (2 hrs)
