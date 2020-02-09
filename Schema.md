@@ -49,6 +49,7 @@
 | response_id  	| string    	|                      	|
 | created_at  	| datetime  	| not null             	|
 | updated_at  	| datetime  	| not null             	|
+* response_id is optional
 
 ## friends
 
