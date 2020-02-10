@@ -5,7 +5,7 @@
 * Frontend auth (6 hrs)
 * Demo user (2 hrs)
 * Styled Signup and Login (4 hrs)
-* Upload to Horuko (2hrs)
+* Upload to Heruko (2hrs)
 
 ## Making rat routes using map (30 hrs)
 * Render a map on the screen (4 hrs)
