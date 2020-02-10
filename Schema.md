@@ -7,7 +7,7 @@
 | last_name       	| string    	| not null              	|
 | email           	| string    	| not null, indexed     	|
 | img_url           	| string    	| not null               	|
-| password_digest 	| string    	|                       	|
+| password_digest 	| string    	| not null, indexed                      	|
 | session_token   	| string    	| not null, indexed     	|
 | birthday        	| date      	| not null              	|
 | gender          	| string    	| not null              	|
@@ -19,7 +19,7 @@
 * index on session_token, unique:true
 * gender inclusion m/f
 * default img_url
-* country inclusion big ole country dropdown (constant)
+* country inclusion lil ole country dropdown (constant)
 
 ## rat routes
 
@@ -27,9 +27,6 @@
 |--------------	|-----------	|----------------------	|
 | id           	| integer   	| not null, primary ke 	|
 | user_id      	| integer   	| not null, foreign     |
-| longitude    	| float     	| not null             	|
-| latitude     	| float     	| not null             	|
-| scale        	| float     	| not null             	|
 | route_name   	| string    	| not null             	|
 | distance     	| integer   	| not null             	|
 | duration     	| integer   	| not null             	|
