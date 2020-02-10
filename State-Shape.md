@@ -27,7 +27,7 @@
         duration: 434,
         distance: 4.4,
         rodent_count: 43,
-        waypoints: "[43434,43432,542545]",
+        waypoints: "[123,456]",
         userId: 1
       },
       3: {
@@ -39,16 +39,23 @@
         duration: 44,
         distance: 2.4,
         rodent_count: 13,
-        waypoints: "[5345,5345,34545]",
+        waypoints: "[]",
         userId: 2
       }
     },
-    friends: {
-      1: {
-        id: 1,
-        user1_id: 2,
-        user2_id: 1
-      }
+    waypoints: {
+      123: {
+        id: 123,
+        route_id: 1
+        latitude: 32232,
+        longitude: 1232323
+      },
+       456: {
+        id: 123,
+        route_id: 1
+        latitude: 344345,
+        longitude: 23452345
+      },
     },
     comments: {
       1: {
