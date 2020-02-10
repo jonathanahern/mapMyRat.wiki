@@ -5,6 +5,7 @@
 * Frontend auth (6 hrs)
 * Demo user (2 hrs)
 * Styled Signup and Login (4 hrs)
+* Upload to Horuko (2hrs)
 
 ## Making rat routes using map (30 hrs)
 * Render a map on the screen (4 hrs)
@@ -34,8 +35,8 @@
 * Tie to backend with tables (2 hrs)
 * Style the comment fields (1 hr)
 
-## Wrap Up
+## Wrap Up (9 hrs)
 * Clean site (3 hrs)
 * Ready for mobile (4 hrs)
-* Push to Heroku (3 hrs)
+* Create production readme (2 hrs)
 
