@@ -15,7 +15,7 @@
 * Log different rodents (4 hrs)
 * Style map UI (6 hrs)
 
-## Dashboard that tracks completed runs (21 hrs)
+## Dashboard that tracks completed rodent runs (21 hrs)
 * Track stats (3 hrs)
 * Add front end functionality (4 hrs)
 * Tie to backend (3 hrs)
