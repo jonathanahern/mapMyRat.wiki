@@ -39,6 +39,17 @@
 | updated_at   	| datetime  	| not null             	|
 * be unique name to user
 
+## waypoints
+
+| column name  	| data type 	| details              	|
+|--------------	|-----------	|----------------------	|
+| id           	| integer   	| not null, primary ke 	|
+| route_id     	| integer   	| not null, foreign     |
+| longitude    	| float     	| not null             	|
+| latitude     	| float     	| not null             	|
+| created_at   	| datetime  	| not null             	|
+| updated_at   	| datetime  	| not null             	|
+
 ## comments
 
 | column name 	| data type 	| details              	|
