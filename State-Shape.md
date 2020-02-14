@@ -27,7 +27,7 @@
         duration: 434,
         distance: 4.4,
         rodent_count: 43,
-        waypoints: "[123,456]",
+        waypoints: [123,456],
         userId: 1
       },
       3: {
@@ -39,7 +39,7 @@
         duration: 44,
         distance: 2.4,
         rodent_count: 13,
-        waypoints: "[]",
+        waypoints: [],
         userId: 2
       }
     },
