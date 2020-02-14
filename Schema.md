@@ -7,12 +7,11 @@
 | last_name       	| string    	| not null              	|
 | email           	| string    	| not null, indexed     	|
 | img_url           	| string    	| not null               	|
-| password_digest 	| string    	| not null, indexed                      	|
+| password_digest 	| string    	| not null, indexed             |
 | session_token   	| string    	| not null, indexed     	|
 | birthday        	| date      	| not null              	|
 | gender          	| string    	| not null              	|
 | country         	| string    	| not null              	|
-| subscribed         	| boolean    	| not null              	|
 | created_at  	        | datetime  	| not null              	|
 | updated_at     	| datetime  	| not null              	|
 * index on email, unique: true
